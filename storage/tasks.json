@@ -1,0 +1,23 @@
+[
+    {
+        "task_id": 1,
+        "title": "Finish project",
+        "priority": 9,
+        "due_date": "2026-02-20",
+        "completed": false
+    },
+    {
+        "task_id": 2,
+        "title": "Buy milk",
+        "priority": 3,
+        "due_date": "2026-02-18",
+        "completed": false
+    },
+    {
+        "task_id": 3,
+        "title": "mat224",
+        "priority": 3,
+        "due_date": "2021-12-13",
+        "completed": false
+    }
+]
